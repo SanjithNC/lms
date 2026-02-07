@@ -1,0 +1,78 @@
+:root {
+  /* Governance Palette */
+  --gov-primary: #0F172A;
+  /* Slate 900 */
+  --gov-secondary: #334155;
+  /* Slate 700 */
+  --gov-background: #F8FAFC;
+  /* Slate 50 */
+  --gov-surface: #FFFFFF;
+  --gov-text: #1E293B;
+  /* Slate 800 */
+  --gov-text-muted: #64748B;
+
+  --gov-accent: #0284C7;
+  /* Sky 600 */
+  --gov-danger: #EF4444;
+  --gov-success: #10B981;
+  --gov-warning: #F59E0B;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  /* Borders */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --border-light: #E2E8F0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--gov-background);
+  color: var(--gov-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  color: var(--gov-primary);
+}
+
+a {
+  color: var(--gov-accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-md);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+@media (min-width: 768px) {
+  .grid-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
